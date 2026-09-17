@@ -1,0 +1,130 @@
+# GitLab Premium: Price the Platform Without Breaking the Path Into It
+
+## The decision
+
+It is March 3, 2023. You are the **fictional Group Product Manager for Pricing and Packaging** at GitLab. The day before, GitLab publicly announced that Premium's list price would rise from $19 to $29 per user per month on April 3. Existing Premium customers renewing during the following year would receive a one-time $24 transition price. GitLab described this as its first price increase in more than five years and said Premium had gained more than 400 features over that period. [GL-01]
+
+The $29 list price and April 3 effective date are now public commitments. Your decision rights cover the **migration and packaging policy around that commitment**: which customer segment to prioritize, whether to add one constrained rescue offer or packaging pilot, what to measure, and what evidence would make you reverse course. You must give the executive team a recommendation in 48 hours.
+
+Your conflict is real. A platform that replaces multiple tools may justify a higher price. Yet a single per-user price can charge a light collaborator the same as a developer who uses release controls, CI/CD, planning, and support. A concession may protect adoption while weakening the platform story, creating billing complexity, or teaching customers to wait for discounts. Holding firm may improve revenue per retained seat while accelerating seat removal, downgrades, or churn among customers that do not perceive the whole platform's value.
+
+**Historical evidence cutoff: March 2, 2023, 11:59 p.m. UTC.** All company and market facts available to you appear below and were public by that cutoff. Later outcomes are intentionally excluded. The role, internal constraints, customer portfolio, projections, stakeholder statements, and branch shock are exercise assumptions.
+
+## What the public record says
+
+GitLab had already simplified its packaging. In January 2021 it announced that Bronze/Starter would be phased out, leaving Free, Premium, and Ultimate across SaaS and self-managed deployment. GitLab said many Bronze/Starter customers had adopted the product for source-code management or CI, while the company wanted to position GitLab as a complete DevOps platform. For eligible customers with 25 seats or fewer, the published migration path included $6, $9, and $15 per-user monthly Premium prices over three successive renewal years. [GL-02]
+
+The new Premium announcement continues that platform logic. GitLab named capabilities spanning planning, pipeline execution, release controls, compliance, and performance as evidence of the tier's expanded value. It did not announce a new lower paid tier. The dated announcement establishes the $29 list price and the one-time $24 renewal transition through April 2, 2024. [GL-01] Detailed add-on-seat and true-up mechanics are excluded: the current FAQ is undated and cannot establish exactly what was public at the cutoff.
+
+The business entered this decision with strong reported growth and incomplete behavioral evidence. For the quarter ended October 31, 2022, GitLab reported $113.0 million in revenue, up 69% year over year, a non-GAAP operating margin of negative 19%, and dollar-based net retention above 130%. [GL-03] Its Form 10-Q reported 6,469 customers with more than $5,000 in annual recurring revenue, up 59% year over year, and 638 customers with at least $100,000 in ARR, up 49%. [GL-04]
+
+Be careful with the net-retention number. GitLab defined dollar-based net retention as current ARR from the prior-year customer cohort divided by that cohort's prior ARR; the current-period numerator includes upsells, price adjustments, user growth, contraction, and attrition. [GL-04] A future rise in that metric would not, by itself, show that customers valued the new packaging: price, seats, tier moves, and churn all enter the same ratio.
+
+Competition also complicates a direct price comparison. GitHub had publicly reduced its Team plan from $9 to $4 per user per month and made private repositories with unlimited collaborators available in Free. It described Team as adding advanced features and personalized support, while enterprise features such as SAML required a higher plan. [GL-05] This is a useful signal that low-cost collaboration alternatives existed, but it is not an apples-to-apples comparison with GitLab Premium's stated end-to-end platform scope.
+
+## Definitions
+
+- **CI/CD:** continuous integration and continuous delivery/deployment; practices and tooling for testing and releasing software changes.
+- **DevSecOps platform:** an integrated set of tools for development, security, and operations. Platform breadth does not establish how much a particular customer uses.
+- **SaaS versus self-managed:** software operated by the provider versus software the customer operates in its own chosen environment.
+- **ARR (annual recurring revenue):** recurring monthly subscription value multiplied by 12. The exercise uses contracted run-rate, not GAAP revenue.
+- **Billable-seat retention:** projected billable seats after logo loss and seat reductions, divided by starting seats.
+- **Packaging:** which capabilities, users, and service levels are combined into an offer.
+- **Price realization:** realized recurring revenue divided by the revenue that list price would produce for the same starting seat count.
+- **Guardrail:** a metric that must remain within a threshold while optimizing the primary outcome.
+
+## Exhibit 1 — The packaging path
+
+The public-action column contains **reported facts**; the strategic-implication column contains **author interpretations**, except for the explicitly derived price arithmetic.
+
+| Date | Public action | Strategic implication |
+|---|---|---|
+| Jan. 26, 2021 | GitLab announced the phaseout of Bronze/Starter and a three-tier Free/Premium/Ultimate model. [GL-02] | A simpler portfolio strengthens the platform narrative but removes a low-price paid step. |
+| Jan. 2021 onward | Small eligible former Bronze/Starter customers were offered a graduated Premium transition ending at $15 per user per month in year three. [GL-02] | Earlier transition promises may shape expectations; actual exposure depends on contract terms. |
+| Mar. 2, 2023 | GitLab announced a $29 Premium list price from April 3 and a one-time $24 renewal price for eligible existing customers. [GL-01] | List price rises 52.6%; the transition price rises 26.3% from $19. |
+
+The percentage changes in the last row are **derived calculations**: `(29 - 19) / 19 = 52.6%` and `(24 - 19) / 19 = 26.3%`, rounded to one decimal place.
+
+## Exhibit 2 — Public business signals before the decision
+
+The values are **reported facts**. The final column gives **author interpretations and evidence limits**. Financial figures are for GitLab's fiscal third quarter ended October 31, 2022 unless noted.
+
+| Signal | Public value | What it can and cannot tell you |
+|---|---:|---|
+| Quarterly revenue | $113.0M, +69% year over year [GL-03] | Shows growth before the price change; does not reveal Premium elasticity. |
+| Non-GAAP operating margin | (19)% [GL-03] | Creates pressure for efficient growth; it is a company-wide, non-GAAP measure. |
+| Dollar-based net retention | Above 130% [GL-03] [GL-04] | Shows prior-customer ARR expansion; mixes price, seats, tier changes, contraction, and churn. |
+| Customers with >$5K ARR | 6,469, +59% year over year [GL-04] | Indicates growth among material customers; excludes trials and smaller paid customers. |
+| Customers with >=$100K ARR | 638, +49% year over year [GL-04] | Supports an enterprise-growth thesis; says nothing about the Premium share of those customers. |
+| Typical subscription term | One to three years [GL-04] | Means renewal exposure arrives over time and observed cohorts will be staggered. |
+
+## Exhibit 3 — Renewal portfolio and alternatives
+
+**Exercise assumptions — synthetic, not company data.** The sample below is a teaching portfolio, not GitLab's customer mix or forecast. All prices are USD per billable user per month, billed annually. “Projected seats” already combine assumed logo renewal and within-account seat reduction. Incremental program costs are total USD costs over the first 12 months, including launch and incremental service, and exclude ordinary product, sales, and support costs. Subtracting them from ARR is a simplified annual planning comparison, not recognized profit or actual cash flow.
+
+Starting portfolio: 43,400 Premium seats at $19 per month, or **$9,895,200 current ARR** (`43,400 × $19 × 12`).
+
+This is a mechanical reference baseline, not a no-change retention forecast. Assume all modeled seats have already reached $19, including former Starter customers with different prior contract histories. Do not infer that the real 2021 transition offers had universally expired. A is the execution baseline given the announced commitment; B and C are proposed exceptions to it.
+
+| Alternative | Platform consolidators (24,000 starting seats) | CI/collaboration-focused (14,400) | Former Starter migrators (5,000) | Projected billed ARR | Incremental program cost |
+|---|---:|---:|---:|---:|---:|
+| A. Execute announced transition; targeted enablement | 21,883 Premium seats at $24 | 9,884 Premium seats at $24 | 2,480 Premium seats at $24 | $9.86M | $0.12M |
+| B. Pilot a narrower “Focus” package for 12 months | 21,600 Premium at $24 | 3,600 Premium at $24 + 8,640 Focus at $15 | 500 Premium at $24 + 3,600 Focus at $15 | $9.60M | $0.42M |
+| C. Extend $19 legacy pricing one year for this portfolio | 23,040 seats at $19 | 13,104 seats at $19 | 4,500 seats at $19 | $9.27M | $0.08M |
+
+For Alternative B, assume Focus includes repository management, standard code review, and basic CI controls, but excludes advanced release controls, portfolio planning, priority support, and high-availability features. The pilot is available only at renewal and cannot be mixed with Premium inside one top-level customer namespace during the pilot.
+
+**Exercise assumptions — synthetic, not company data.** Leadership imposes these constraints:
+
+- The $29 list price and April 3 effective date cannot change.
+- One rescue motion may launch: a new package pilot, a time-bound legacy extension, or targeted commercial credits.
+- Billing can support one new SKU in eight weeks; mixed plans within a namespace require at least six months.
+- Direct launch and service cost must stay below $500,000 for this portfolio.
+- No open-source feature may be moved from Free into a paid tier for this exercise.
+- Finance wants at least $9.5M of billed ARR before incremental program cost; Product will accept less only with a measured learning plan and an explicit path to the $29 tier.
+
+## Exhibit 4 — Required math and uncertainty
+
+**Derived calculations using Exhibit 3's synthetic assumptions.**
+
+Alternative A retains 34,247 billable seats, or 78.9% of the starting total. At $24, the seat-retention rate needed to preserve current ARR is `19 / 24 = 79.2%`. The scenario is therefore just below ARR-neutral before its $120,000 program cost. At the eventual $29 list price, the mechanical ARR-neutral threshold would be `19 / 29 = 65.5%`, but that figure is not a forecast: customer behavior may change again when the transition expires.
+
+You should verify all three billed-ARR totals and calculate **billed ARR minus incremental program cost**. Then run at least one sensitivity. Examples include changing Focus adoption, varying Alternative A's retained seats by plus or minus five percentage points, or testing a different price for the Focus pilot.
+
+The projections do not include expansion, Ultimate upgrades, discounting outside the stated offers, sales-cycle delays, support load beyond the listed costs, or customer acquisition. Those omissions prevent a mechanically “correct” answer.
+
+## Branch shock — open after your first recommendation
+
+**Exercise assumption — synthetic, not company data.** Sales escalates a 2,000-seat collaboration-focused customer. It has 350 developers who use advanced release controls and 1,650 Reporter-style stakeholders who mostly review roadmaps, issues, and releases. Procurement caps the renewal at $480,000 per year. Uniform pricing would cost $576,000 at the $24 transition rate (`2,000 × $24 × 12`) and $696,000 at $29. The account will sign for one year if GitLab can keep advanced controls for developers and price light collaborators at no more than $18 per user per month; otherwise it will run a migration evaluation. Billing cannot support mixed entitlements by April 3, but a manually administered commercial credit is feasible for at most 15 named strategic accounts.
+
+Revise your recommendation. Decide whether the exception is a useful bridge to role-based packaging, a precedent that undermines the model, or evidence that your original segment choice was wrong. Quantify the proposed account economics and name the operational debt you would accept.
+
+## Your staged tasks
+
+### Stage 1 — Diagnose
+
+1. State the customer and business problem without assuming that either “platform value” or “price sensitivity” applies equally to all segments.
+2. Identify the segment you would optimize first and the behavior you most need to learn before its next renewal.
+3. Name two facts you do **not** have and explain how their absence should change decision confidence.
+
+### Stage 2 — Decide and calculate
+
+1. Choose A, B, C, or a tightly scoped hybrid. Explicitly reject at least one alternative.
+2. Show the Exhibit 3 calculations, including units and rounding, and one sensitivity analysis.
+3. Explain the customer-value, business-outcome, and feasibility tradeoffs. Do not use GitHub's $4 Team price as if the products were feature-equivalent.
+
+### Stage 3 — Roll out and learn
+
+Design a 90-day launch plan and a renewal-cohort measurement plan. Include:
+
+- the treatment and comparison groups or another credible identification strategy;
+- a primary metric plus at least three guardrails covering revenue, customer behavior, and operations;
+- how you will separate price effects from seat growth, tier moves, and pre-existing risk;
+- one decision-reversal condition with a threshold and time window;
+- your response to the branch shock.
+
+## Final deliverable
+
+Prepare a two-page executive memo plus one calculation appendix. Lead with the recommendation, chosen segment, and rejected alternative. End with the 90-day action sequence, metric definitions, and the exact condition that would make you stop, narrow, or expand the policy.
+
+There are multiple defensible answers. You are assessed on evidence discipline, explicit assumptions, coherent economics, segmentation, learning design, and your willingness to define what would prove your recommendation wrong.

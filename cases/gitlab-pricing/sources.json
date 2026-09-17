@@ -1,0 +1,113 @@
+[
+  {
+    "id": "GL-01",
+    "title": "New pricing for GitLab Premium",
+    "publisher": "GitLab",
+    "url": "https://about.gitlab.com/blog/gitlab-premium-update/",
+    "published": "2023-03-02",
+    "accessed": "2026-09-17",
+    "locator": "Opening paragraph and 'GitLab Premium evolution and benefits' section",
+    "supports": [
+      "Premium list price would increase from $19 to $29 per user per month effective April 3, 2023",
+      "Eligible existing customers would receive a one-time $24 transition price for upcoming renewals through April 2, 2024",
+      "GitLab characterized the change as its first price increase in more than five years and said Premium had added more than 400 features"
+    ],
+    "limitations": "Company-authored announcement and value framing; it provides no customer-level elasticity, tier mix, discount, churn, or causal outcome data.",
+    "phase": "decision"
+  },
+  {
+    "id": "GL-02",
+    "title": "GitLab is moving to a three-tier product subscription model",
+    "publisher": "GitLab",
+    "url": "https://about.gitlab.com/blog/new-gitlab-product-subscription-model/",
+    "published": "2021-01-26",
+    "accessed": "2026-09-17",
+    "locator": "'Why phase out the Bronze and Starter tiers?', 'Name change for the GitLab tiers', and 'Timeline and transition offers'",
+    "supports": [
+      "GitLab phased out Bronze/Starter and standardized Free, Premium, and Ultimate tier names across deployment models",
+      "GitLab framed the change as a move from source-code-management or CI adoption toward a complete DevOps platform",
+      "Published small-customer transition offers included $6, $9, and $15 per-user monthly Premium prices across three renewal years"
+    ],
+    "limitations": "Company-authored rationale; realized customer uptake and outcomes of transition offers are not disclosed, and the post may have live links to pages that changed later.",
+    "phase": "decision"
+  },
+  {
+    "id": "GL-03",
+    "title": "GitLab Reports Third Quarter Fiscal Year 2023 Financial Results",
+    "publisher": "GitLab",
+    "url": "https://about.gitlab.com/press/releases/2022-12-05-gitlab-reports-third-quarter-fiscal-year-2023-financial-results/",
+    "published": "2022-12-05",
+    "accessed": "2026-09-17",
+    "locator": "Fiscal Third Quarter Highlights and management statements",
+    "supports": [
+      "Quarterly revenue was $113.0 million, up 69% year over year",
+      "GAAP operating margin was negative 50% and non-GAAP operating margin was negative 19%",
+      "GitLab reported dollar-based net retention above 130%"
+    ],
+    "limitations": "Issuer press release with non-GAAP measures and management framing; the page does not disclose Premium-specific customers, ARR, price realization, or elasticity.",
+    "phase": "decision"
+  },
+  {
+    "id": "GL-04",
+    "title": "GitLab Inc. Form 10-Q for the quarter ended October 31, 2022",
+    "publisher": "U.S. Securities and Exchange Commission",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828022031412/gtlb-20221031.htm",
+    "published": "2022-12-06",
+    "accessed": "2026-09-17",
+    "locator": "Management's Discussion and Analysis, pp. 35\u201338; Key Business Metrics; Risk Factors, pp. 76\u201380",
+    "supports": [
+      "GitLab reported 6,469 customers with more than $5,000 ARR and 638 customers with at least $100,000 ARR as of October 31, 2022",
+      "Dollar-based net retention includes upsells, price adjustments, user growth, contraction, and attrition",
+      "Typical self-managed or SaaS subscription terms were one to three years",
+      "GitLab disclosed risks from customer downtiers, seat decreases, prices, competitors, and limited historical purchasing-trend data"
+    ],
+    "limitations": "Regulatory filing contains issuer-reported data and broad risk disclosures; it does not isolate Premium tier economics or customer behavior by segment.",
+    "phase": "decision"
+  },
+  {
+    "id": "GL-05",
+    "title": "GitHub is free for teams",
+    "publisher": "GitHub",
+    "url": "https://github.blog/news-insights/product-news/github-is-now-free-for-teams/",
+    "published": "2020-04-14",
+    "accessed": "2026-09-17",
+    "locator": "Announcement body; page notes update on May 31, 2022",
+    "supports": [
+      "GitHub made private repositories with unlimited collaborators available on its Free plan",
+      "GitHub reduced its Team plan from $9 to $4 per user per month",
+      "GitHub described Team and enterprise upgrades as adding advanced features, enterprise features, or personalized support"
+    ],
+    "limitations": "Competitor-authored announcement; its plans are not feature-equivalent to GitLab Premium, and the post does not provide total customer cost or migration cost.",
+    "phase": "decision"
+  },
+  {
+    "id": "GL-07",
+    "title": "GitLab Reports Second Quarter Fiscal Year 2024 Financial Results",
+    "publisher": "GitLab, filed with the U.S. Securities and Exchange Commission",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828023031380/gitlab-ex99120230731fy24.htm",
+    "published": "2023-09-05",
+    "accessed": "2026-09-17",
+    "locator": "Exhibit 99.1, Business Highlights",
+    "supports": [
+      "GitLab reported 7,815 customers with more than $5,000 ARR and 810 customers with more than $100,000 ARR",
+      "GitLab reported dollar-based net retention of 124%"
+    ],
+    "limitations": "Post-cutoff issuer release with aggregate metrics. It does not isolate the price increase, Premium, cohorts, seats, discounts, or causal effects.",
+    "phase": "outcome"
+  },
+  {
+    "id": "GL-08",
+    "title": "GitLab Q4 FY2024 Earnings Prepared Remarks",
+    "publisher": "GitLab Investor Relations",
+    "url": "https://s204.q4cdn.com/984476563/files/doc_financials/2024/q4/Gitlab-Q4-FY24-Earnings-Transcript.pdf",
+    "published": "2024-03-04",
+    "accessed": "2026-09-17",
+    "locator": "Page 8, CFO remarks on Premium pricing (paragraph beginning: There are a number of drivers)",
+    "supports": [
+      "Management said customer behavior following the Premium price increase had been in line with expectations",
+      "Management forecast $10 million to $20 million of incremental FY2025 revenue from the price increase"
+    ],
+    "limitations": "Post-cutoff management assessment and forward-looking estimate; not independent validation, realized revenue, or causal evidence, and no segment-level behavior is disclosed.",
+    "phase": "outcome"
+  }
+]

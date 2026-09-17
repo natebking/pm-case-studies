@@ -1,0 +1,122 @@
+[
+  {
+    "id": "DU-01",
+    "title": "Q4 / FY 2023 Shareholder Letter",
+    "publisher": "Duolingo, Inc. (filed with the U.S. Securities and Exchange Commission)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208824000048/q4fy23shareholderletter.htm",
+    "published": "2024-02-28",
+    "accessed": "2026-09-17",
+    "locator": "pp. 3-5, 10-13; headings 'Fourth Quarter Highlights,' 'Looking Ahead to 2024,' '2024 Financial Profile,' and 'Definitions'",
+    "supports": [
+      "Q4 2023 MAU, DAU, paid-subscriber, revenue, and year-over-year growth figures",
+      "FY 2023 revenue, R&D expense, and financial performance",
+      "Management's stated 2024 priorities across engagement, gamification and social features, English efficacy, and subscription-tier experimentation",
+      "Launch of advanced English content in 17 English-teaching courses in Q1 2024",
+      "Definitions and limitations of company operating metrics"
+    ],
+    "limitations": "Company-authored investor communication. Several statements are forward-looking, adjusted EBITDA is non-GAAP, and user metrics are internally measured and not independently validated. It does not reveal team-level allocation or causal effects.",
+    "phase": "decision"
+  },
+  {
+    "id": "DU-02",
+    "title": "Annual Report on Form 10-K for the year ended December 31, 2023",
+    "publisher": "Duolingo, Inc. / U.S. Securities and Exchange Commission",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208824000050/duol-20231231.htm",
+    "published": "2024-02-29",
+    "accessed": "2026-09-17",
+    "locator": "Item 1, Business, especially pp. 5-15; Item 1A, AI and mission-related risks; Item 7, pp. 65-75",
+    "supports": [
+      "Mission, freemium model, subscriber penetration, and role of free usage in word of mouth, experimentation, and machine learning",
+      "More than one billion exercises completed daily and approximately 8.3% paid-subscriber penetration of average MAUs over the trailing year",
+      "Streak-population figures as of December 2023",
+      "Max availability to a portion of the user base and AI-related product risks",
+      "2023 operating metrics, revenue, and R&D expense"
+    ],
+    "limitations": "Regulatory filing provides company representations and risk disclosures, not independent validation. Metrics use company definitions; several population and time bases differ. Risk factors describe possibilities rather than observed incidence.",
+    "phase": "decision"
+  },
+  {
+    "id": "DU-03",
+    "title": "Registration Statement on Form S-1/A",
+    "publisher": "Duolingo, Inc. / U.S. Securities and Exchange Commission",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828021013980/duolingos-1a1.htm",
+    "published": "2021-07-19",
+    "accessed": "2026-09-17",
+    "locator": "Business section, pp. 126-130, especially 'Our Product Philosophy' and 'Motivating game mechanics'",
+    "supports": [
+      "Company description of how streaks, leaderboards, and other gamification mechanics integrate with learning features",
+      "Company report that more than half of DAUs had a streak longer than seven days and approximately one million learners had a streak longer than 365 days",
+      "Company attribution of an almost 20% increase in average learning time to the launch of leaderboards",
+      "Description of hundreds of A/B tests used to reduce onboarding and subscription friction"
+    ],
+    "limitations": "Fixed, dated SEC filing, but the product descriptions and performance attributions are company representations rather than independent validation. It provides no sample size, confidence interval, experiment design, or basis for the leaderboard attribution. It does not corroborate the later blog's precise 2020 streak-test lifts, which are excluded because the live page was modified after the evidence cutoff and no dated pre-cutoff capture was verified.",
+    "phase": "decision"
+  },
+  {
+    "id": "DU-04",
+    "title": "Q3 2022 Shareholder Letter",
+    "publisher": "Duolingo, Inc. (filed with the U.S. Securities and Exchange Commission)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208822000163/q3fy22duolingoshareholde.htm",
+    "published": "2022-11-10",
+    "accessed": "2026-09-17",
+    "locator": "pp. 4-9, especially 'Practice Makes Perfect' and 'Measuring Efficacy'",
+    "supports": [
+      "Company strategy framing across growing users, teaching better, growing subscribers, proficiency, and subject expansion",
+      "Q3 2022 company report of 10 million DAUs with streaks longer than seven days and 2.3 million with streaks longer than 365 days",
+      "Practice Hub redesign with daily drills reviewing earlier units and practicing speaking and listening",
+      "Company description of redesigned English courses with advanced content and new immersive exercise types"
+    ],
+    "limitations": "Fixed, dated investor filing containing management claims. It does not provide experiment design or establish that the described product changes caused retention or proficiency outcomes. It does not corroborate the later blog's precise spaced-repetition explanation, which is excluded because the live page was modified after the evidence cutoff and no dated pre-cutoff capture was verified.",
+    "phase": "decision"
+  },
+  {
+    "id": "DU-05",
+    "title": "'Duolingo Max' Shows the Future of AI Education",
+    "publisher": "Duolingo, Inc. Investor Relations",
+    "url": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education",
+    "published": "2023-03-14",
+    "accessed": "2026-09-17",
+    "locator": "Announcement body; feature bullets 'Explain My Answer' and 'Roleplay'",
+    "supports": [
+      "Launch description of Max as a higher subscription tier powered by GPT-4",
+      "Initial Explain My Answer and Roleplay feature descriptions",
+      "Initial availability on iOS in the United States and select markets"
+    ],
+    "limitations": "Promotional company announcement issued at launch. It contains no adoption, retention, learning-outcome, model-cost, or controlled-experiment data and cannot establish efficacy.",
+    "phase": "decision"
+  },
+  {
+    "id": "DU-06",
+    "title": "Q1 2023 Shareholder Letter",
+    "publisher": "Duolingo, Inc. (filed with the U.S. Securities and Exchange Commission)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208823000101/duolingo_q1-2023xshareho.htm",
+    "published": "2023-05-09",
+    "accessed": "2026-09-17",
+    "locator": "pp. 4-6, especially 'How AI Fits Into Our Competitive Advantage'",
+    "supports": [
+      "Company use of GPT-4 to accelerate creation of intermediate and advanced language-course content",
+      "Company statement that GPT-4 could generate sentences and exercises in seconds, freeing its experts to focus on other course improvements",
+      "Company description of combining GPT-4 with proprietary machine-learning systems rather than using it off the shelf",
+      "Early-stage status and planned broader testing of Max"
+    ],
+    "limitations": "Fixed, dated investor filing containing management claims, not audited productivity or quality evidence. It gives no generated-content error rate, cost comparison, human-review workflow, or causal learning measure. The later blog's detailed prompt, editing, and quality-correction workflow is excluded because the live page was modified after the cutoff and no dated pre-cutoff capture was verified.",
+    "phase": "decision"
+  },
+  {
+    "id": "DU-07",
+    "title": "Q4 / FY 2024 Shareholder Letter",
+    "publisher": "Duolingo, Inc. (filed with the U.S. Securities and Exchange Commission)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208825000039/q4fy24duolingo12-31x24shar.htm",
+    "published": "2025-02-27",
+    "accessed": "2026-09-17",
+    "locator": "pp. 4-8 and 10-14; sections 'User growth,' 'Monetization,' and 'Profitability and operational efficiency'",
+    "supports": [
+      "Q4 2024 MAU, DAU, paid-subscriber, and DAU/MAU figures",
+      "Company statements about Friend Streak adoption and Max availability and subscriber share",
+      "Company description of Video Call's role and AI-assisted content-production efficiency",
+      "Reported gross-margin pressure from generative-AI costs"
+    ],
+    "limitations": "Post-cutoff company investor communication used only for facilitator outcome discussion. It reports a bundle of concurrent initiatives and cannot identify causal effects or reveal the actual March 2024 allocation decision.",
+    "phase": "outcome"
+  }
+]

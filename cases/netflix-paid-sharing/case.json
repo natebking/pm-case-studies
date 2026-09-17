@@ -1,0 +1,16 @@
+{
+  "id": "netflix-paid-sharing",
+  "title": "Netflix: paid sharing without losing the household",
+  "version": "1.0.0",
+  "difficulty": "intermediate",
+  "estimated_minutes": 90,
+  "decision_date": "2023-02-09",
+  "evidence_cutoff": "2023-02-08",
+  "learning_objectives": [
+    "Separate payer and viewer incentives in a monetization decision",
+    "Model incremental revenue and operational costs without double counting",
+    "Design a rollout that measures customer harm and delayed churn",
+    "Revise a recommendation when uncertain assumptions change"
+  ],
+  "tags": ["strategy", "monetization", "customer-trust", "experimentation"]
+}

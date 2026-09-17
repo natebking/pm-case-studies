@@ -1,0 +1,23 @@
+{
+  "id": "gitlab-pricing",
+  "title": "GitLab Premium: Price the Platform Without Breaking the Path Into It",
+  "version": "1.0.0",
+  "difficulty": "advanced",
+  "estimated_minutes": 80,
+  "decision_date": "2023-03-03",
+  "evidence_cutoff": "2023-03-02",
+  "learning_objectives": [
+    "Distinguish list-price strategy from migration, packaging, and customer-segmentation decisions",
+    "Model price-volume tradeoffs with transparent synthetic assumptions and sensitivity thresholds",
+    "Design a rollout that tests willingness to pay without confusing reported revenue metrics with causal evidence",
+    "Set customer, business, and operational guardrails plus an explicit decision-reversal condition"
+  ],
+  "tags": [
+    "pricing",
+    "packaging",
+    "b2b-saas",
+    "devsecops",
+    "segmentation",
+    "migration"
+  ]
+}

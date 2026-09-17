@@ -1,0 +1,17 @@
+# Licensing
+
+Original case studies, exhibits, prompts, metadata, templates, and documentation
+in this repository are licensed under the Creative Commons Attribution 4.0
+International license (CC BY 4.0). The full text is in
+`LICENSES/CC-BY-4.0.txt` and at https://creativecommons.org/licenses/by/4.0/.
+
+The Python files in `scripts/` are licensed under the MIT license in
+`LICENSES/MIT.txt`.
+
+Attribution: “PM Case Studies contributors, PM Case Studies,
+https://github.com/natebking/pm-case-studies, CC BY 4.0.” Identify your changes
+when sharing an adaptation. These materials are provided without warranty.
+
+Linked third-party publications and company trademarks are not covered by these
+licenses. They remain subject to their respective owners' rights. Company names
+identify case subjects; no endorsement or affiliation is claimed.

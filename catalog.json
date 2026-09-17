@@ -1,0 +1,71 @@
+[
+  {
+    "id": "duolingo-retention",
+    "title": "Duolingo: What Should the Next Product Team Optimize?",
+    "version": "1.0.0",
+    "difficulty": "advanced",
+    "estimated_minutes": 80,
+    "decision_date": "2024-03-01",
+    "evidence_cutoff": "2024-02-29",
+    "learning_objectives": [
+      "Choose a target learner segment and product investment when engagement, monetization, and learning quality do not move together",
+      "Distinguish company-reported facts from derived calculations, interpretations, and synthetic exercise assumptions",
+      "Calculate retention, contribution, and learning-outcome effects from a common cohort and test a key sensitivity",
+      "Design a staged experiment with learning-quality guardrails and an explicit reversal rule",
+      "Revise a recommendation when a staged shock changes the evidence"
+    ],
+    "tags": [
+      "growth",
+      "retention",
+      "learning-quality",
+      "freemium",
+      "experimentation",
+      "ai",
+      "portfolio-prioritization"
+    ]
+  },
+  {
+    "id": "gitlab-pricing",
+    "title": "GitLab Premium: Price the Platform Without Breaking the Path Into It",
+    "version": "1.0.0",
+    "difficulty": "advanced",
+    "estimated_minutes": 80,
+    "decision_date": "2023-03-03",
+    "evidence_cutoff": "2023-03-02",
+    "learning_objectives": [
+      "Distinguish list-price strategy from migration, packaging, and customer-segmentation decisions",
+      "Model price-volume tradeoffs with transparent synthetic assumptions and sensitivity thresholds",
+      "Design a rollout that tests willingness to pay without confusing reported revenue metrics with causal evidence",
+      "Set customer, business, and operational guardrails plus an explicit decision-reversal condition"
+    ],
+    "tags": [
+      "pricing",
+      "packaging",
+      "b2b-saas",
+      "devsecops",
+      "segmentation",
+      "migration"
+    ]
+  },
+  {
+    "id": "netflix-paid-sharing",
+    "title": "Netflix: paid sharing without losing the household",
+    "version": "1.0.0",
+    "difficulty": "intermediate",
+    "estimated_minutes": 90,
+    "decision_date": "2023-02-09",
+    "evidence_cutoff": "2023-02-08",
+    "learning_objectives": [
+      "Separate payer and viewer incentives in a monetization decision",
+      "Model incremental revenue and operational costs without double counting",
+      "Design a rollout that measures customer harm and delayed churn",
+      "Revise a recommendation when uncertain assumptions change"
+    ],
+    "tags": [
+      "strategy",
+      "monetization",
+      "customer-trust",
+      "experimentation"
+    ]
+  }
+]
