@@ -28,6 +28,13 @@ for you if calculation is not the skill you are practicing.
 
 ## Control the AI
 
+To generate new quiz examples, upload `practice/quiz-generator.md` instead of an
+existing case. Specify a topic, level, and duration, or let it ask for your topic.
+For example: “Quiz me on retention metrics with three original scenarios. Use
+diagnostic mode and give feedback after the third answer.” Add one learner packet
+if you want variations on that public case. Use a fresh chat containing only public
+materials; keep private course files out of the generation context.
+
 The coach should say “the packet does not establish that” when information is
 missing. It may offer a clearly labeled hypothetical value if you agree to use
 one. It should not fabricate research, claim to represent the company, browse

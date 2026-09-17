@@ -72,6 +72,16 @@ def outputs():
                        portable(read(f"{base}/facilitator.md"), base), source_notes(sources),
                        read("docs/RUBRIC.md"), attribution]
         packets[f"practice/{slug}-facilitator.md"] = "\n\n---\n\n".join(facilitator) + "\n"
+    generator = ["# AI quiz generator — standalone packet\n\n"
+                 f"Repository edition: {read('VERSION')}. Upload this file to your AI to generate "
+                 "fresh cases and quiz one learner. No existing case or private course is required.",
+                 portable(read("prompts/generate-quiz.md"), "prompts"),
+                 portable(read("docs/SOURCE-POLICY.md"), "docs"),
+                 read("docs/RUBRIC.md"), read("templates/session-record.md"),
+                 f"PM Case Studies contributors · [Repository]({REPO}) · "
+                 "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). "
+                 "AI-assisted educational instructions; assessment is provisional."]
+    packets["practice/quiz-generator.md"] = "\n\n---\n\n".join(generator) + "\n"
     packets["catalog.json"] = json.dumps(catalog, indent=2, ensure_ascii=False) + "\n"
     return packets
 

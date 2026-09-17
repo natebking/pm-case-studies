@@ -1,5 +1,43 @@
 # Review record
 
+## Quiz generation and source-separation audit — September 17, 2026
+
+For edition 1.1.0, added a standalone generator for fresh fictional scenarios,
+variations on public cases, and short newly researched public-source quizzes.
+The prompt defines individual questioning, delayed answers, adaptive difficulty,
+assessment boundaries, and a transfer check. This extends the existing case-coach
+instructions; it does not imply that a model or learner study was run.
+
+A second static prompt review checked these behaviors and packet completeness.
+It caught and resolved a conflict between diagnostic mode's delayed feedback and
+the general hint rule. Diagnostic and interview modes now defer hints until debrief;
+coached mode can use hints with assistance recorded.
+
+A separate agent audited the published v1.0.0 commit `26a5495`, its 43 tracked
+files, and all reachable history (one commit at that point). No private coaching
+or course-source material, private links or identifiers, completed learner
+records, source bodies, transcripts, screenshots, or archive copies were found.
+The blank private-practice template contains no learner data.
+
+The 19 case source records comprise 8 SEC-hosted filings, 5 Netflix publications,
+3 GitLab publications, 1 Duolingo investor announcement, 1 GitHub publication,
+and 1 GitLab investor PDF on its document CDN. No coach-authored source appears
+in these registries. Source records contain URLs, dates, locators, short factual
+summaries, and limitations. The audit checked recorded provenance and distributed
+contents, not permanent future URL access or every source's copyright status.
+
+**Authoring-process boundary:** an initial sizing check viewed headings and word
+counts from a separate private casebook to gauge depth. Its case bodies were not
+read or copied for these public cases. Research and case prose were produced from
+public sources and labeled exercise assumptions. This process history is distinct
+from what the Git audit can independently establish; the audit is not a claim of
+zero conceptual similarity to any private course.
+
+The new source policy and generator reiterate exclusion of private course inputs.
+Public coach-authored works may be used only through their verified public
+publication and applicable reuse terms. Public accessibility does not establish
+public-domain status. See [the source policy](SOURCE-POLICY.md).
+
 ## Initial edition — September 17, 2026
 
 This edition was researched, drafted, and reviewed with AI assistance. A second

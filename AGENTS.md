@@ -6,6 +6,9 @@ import private course materials, licensed archives, meeting notes, personal
 records, or employer/client documents.
 
 - Read `docs/CASE-STANDARD.md` before authoring a case.
+- Apply `docs/SOURCE-POLICY.md` to authoring and quiz generation. Publicly
+  accessible is not synonymous with public domain. Never transform private
+  coaching content into a public case by paraphrasing or changing names.
 - Cite factual claims with stable source IDs such as `[GL-01]`; record the URL,
   publisher, publication date, access date, locator, supported facts, and limits
   in the case's `sources.json` and readable `sources.md`.

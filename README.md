@@ -28,6 +28,14 @@ browsing is optional and should stay off during the historical simulation.
 
 ## Choose a case
 
+Prefer fresh examples and individual knowledge checks? Upload the standalone
+**[AI quiz generator](practice/quiz-generator.md)** and say: “Generate a 15-minute
+quiz on PM experimentation. Ask one question at a time, adapt to my answers, and
+assess my reasoning.” It can create fictional scenarios, variations on an uploaded
+public case, or new cases using verified public sources. It includes instructions
+for withholding answers, checking calculations, adapting difficulty, and testing
+transfer after feedback. No private course material is needed.
+
 | Case | Practice focus | Time | Start / debrief |
 |---|---|---|---|
 | Netflix: paid sharing | Monetization strategy, customer trust, rollout economics | 75–90 min | [Learner packet](practice/netflix-paid-sharing-learner.md) · [Facilitator](practice/netflix-paid-sharing-facilitator.md) |
@@ -62,6 +70,10 @@ Original teaching content is **CC BY 4.0**; the Python tools are **MIT licensed*
 Linked source works and company marks retain their own rights. See [LICENSE](LICENSE)
 and [source methodology](docs/METHODOLOGY.md). You may adapt the cases and use them
 with an AI under those licenses; preserve citations, assumption labels, and attribution.
+
+The [source policy](docs/SOURCE-POLICY.md) excludes private coaching and course
+material. Public coach-authored sources are eligible under the same citation and
+reuse rules as other public sources; public accessibility does not mean public domain.
 
 To propose a correction or a new case, read [CONTRIBUTING.md](CONTRIBUTING.md).
 Keep your own answers outside a public fork unless you intend to publish them.
