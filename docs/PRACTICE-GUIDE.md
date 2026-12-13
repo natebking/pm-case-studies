@@ -35,7 +35,7 @@ diagnostic mode and give feedback after the third answer.” Add one learner pac
 if you want variations on that public case. Use a fresh chat containing only public
 materials; keep private course files out of the generation context.
 
-The coach should say “the packet does not establish that” when information is
+The coach should say “that isn’t in the packet” when information is
 missing. It may offer a clearly labeled hypothetical value if you agree to use
 one. It should not fabricate research, claim to represent the company, browse
 ahead in history, or grade your answer by matching an eventual company outcome.
