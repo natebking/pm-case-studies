@@ -59,10 +59,10 @@ can use the 30-minute interview mode or the extended sensitivity questions.
 - Editable case files, a [new-case template](templates/new-case.md), and a
   dependency-free Python build that regenerates all upload packets.
 
-The cases support rigorous practice through traceable evidence and inspectable
-reasoning. They are AI-assisted original educational materials, not peer-reviewed
-academic cases or company-endorsed accounts of internal decisions. The
-[review record](docs/REVIEW.md) states what was checked and what remains uncertain.
+Every claim links to a public source so you can check the numbers yourself.
+These are original AI-assisted teaching cases, not peer-reviewed academic
+studies or official company accounts. The [review record](docs/REVIEW.md)
+states what was checked and what remains uncertain.
 
 ## Reuse, corrections, and contribution
 
