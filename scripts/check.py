@@ -13,6 +13,9 @@ CASE_KEYS = {"id", "title", "version", "difficulty", "estimated_minutes",
              "decision_date", "evidence_cutoff", "learning_objectives", "tags"}
 SOURCE_KEYS = {"id", "title", "publisher", "url", "published", "accessed",
                "locator", "supports", "limitations", "phase"}
+SKIP_DIRS = (".git", "dist", "my-practice", "__pycache__", ".venv")
+# Path alternatives are bracketed so this file does not match its own pattern.
+LOCAL_OR_SECRET = re.compile(r"/Users[/]|/home[/]|gh[pousr]_[A-Za-z0-9]{20,}")
 
 
 def validate(root=ROOT):
@@ -110,12 +113,21 @@ def validate(root=ROOT):
                     require(source["id"] not in body and source["url"] not in body,
                             f"{label}: outcome source leaked into learner packet: {source['id']}")
 
+    # Local-path and token scan covers every text file, not only Markdown.
+    for path in root.rglob("*"):
+        if not path.is_file() or any(part in SKIP_DIRS for part in path.relative_to(root).parts):
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            continue
+        require(not LOCAL_OR_SECRET.search(text), f"{path.relative_to(root)}: possible local path or secret")
+
     # File targets only; heading anchors and external URLs require editorial review.
     for path in root.rglob("*.md"):
-        if any(part in (".git", "dist", "my-practice") for part in path.relative_to(root).parts):
+        if any(part in SKIP_DIRS for part in path.relative_to(root).parts):
             continue
         text = path.read_text()
-        require(not re.search(r"/Users/|/home/|gh[pousr]_[A-Za-z0-9]{20,}", text), f"{path.relative_to(root)}: possible local path or secret")
         for target in re.findall(r"\[[^\]]*\]\(([^)]+)\)", text):
             target = target.strip("<>").split("#", 1)[0]
             if not target or urlparse(target).scheme:
